@@ -2,9 +2,13 @@
 
 Erzeugt aus deutschen Katasterdaten (ALKIS) beschriftete Lagepläne als DXF. Läuft vollständig im Browser, ohne eigenen Server.
 
-**Webseite: <https://planwandler.github.io/planwandler/>**
-
 > Die Pläne sind keine amtlichen Lagepläne und ersetzen keine Vermessung.
+
+## Im Browser benutzen
+
+**➜ [planwandler.github.io/planwandler](https://planwandler.github.io/planwandler/)**
+
+Seite öffnen, Bundesland und Adresse eingeben, Plan als DXF speichern. Mehr ist nicht nötig: keine Installation, keine Anmeldung, keine Kosten.
 
 ## Funktionen
 
@@ -27,40 +31,6 @@ Planwandler macht daraus einen einheitlichen Plan:
 4. **Zeichnen:** Aus dem fertigen Plan entstehen die Vorschau und die DXF-Datei.
 
 Alles davon läuft im Browser. Einen eigenen Server gibt es nicht, GitHub Pages liefert nur die Seite selbst aus.
-
-## Schnellstart
-
-Voraussetzung ist [Node.js](https://nodejs.org) ab Version 26.
-
-```sh
-npm ci
-npm run web
-```
-
-Die Webseite läuft dann unter <http://localhost:5173>.
-
-| Befehl | Zweck |
-|---|---|
-| `npm run web` | Entwicklungsserver |
-| `npm run web:bauen` | fertige Seite nach `dist/` bauen |
-| `npm run web:ansehen` | gebaute Seite lokal anzeigen |
-| `npm run konvertiere` | Kommandozeile |
-| `npm test` | Tests |
-| `npm run typecheck` | Typprüfung |
-
-## Kommandozeile
-
-```sh
-npm run konvertiere -- <NAS-Datei.xml> [Ziel.dxf] [Optionen]
-```
-
-| Option | Wirkung |
-|---|---|
-| `--massstab 1000` | Schriftgrößen für einen Ausdruck in 1:1000, Standard ist 1:500 |
-| `--nullpunkt` | verschiebt den Plan in die Nähe von 0/0 und notiert den Versatz im Plan |
-| `--fuellung` | füllt Gebäude und Nutzungsflächen farbig |
-
-Ohne Zielangabe landet die DXF in `ausgabe/`. Eine vorhandene Datei wird überschrieben. ZIP-Archive nimmt nur die Webseite an.
 
 ## Ausgabe
 
@@ -95,7 +65,47 @@ Hauses. Eigene Dateien verlassen das Gerät nicht. Eine Content Security Policy 
 
 Eigene NAS-Dateien können Angaben zu Eigentümern enthalten. Der Leser übernimmt nur Objekte einer Positivliste, Tests prüfen das.
 
-## Aufbau
+---
+
+## Für Entwickler
+
+Dieser Teil ist nur für dich, wenn du am Code arbeiten oder die Kommandozeile nutzen willst. Zum Erstellen von Plänen reicht die Webseite.
+
+### Lokal starten
+
+Voraussetzung ist [Node.js](https://nodejs.org) ab Version 26.
+
+```sh
+npm ci
+npm run web
+```
+
+Die Webseite läuft dann unter <http://localhost:5173>.
+
+| Befehl | Zweck |
+|---|---|
+| `npm run web` | Entwicklungsserver |
+| `npm run web:bauen` | fertige Seite nach `dist/` bauen |
+| `npm run web:ansehen` | gebaute Seite lokal anzeigen |
+| `npm run konvertiere` | Kommandozeile |
+| `npm test` | Tests |
+| `npm run typecheck` | Typprüfung |
+
+### Kommandozeile
+
+```sh
+npm run konvertiere -- <NAS-Datei.xml> [Ziel.dxf] [Optionen]
+```
+
+| Option | Wirkung |
+|---|---|
+| `--massstab 1000` | Schriftgrößen für einen Ausdruck in 1:1000, Standard ist 1:500 |
+| `--nullpunkt` | verschiebt den Plan in die Nähe von 0/0 und notiert den Versatz im Plan |
+| `--fuellung` | füllt Gebäude und Nutzungsflächen farbig |
+
+Ohne Zielangabe landet die DXF in `ausgabe/`. Eine vorhandene Datei wird überschrieben. ZIP-Archive nimmt nur die Webseite an.
+
+### Aufbau
 
 | Pfad | Aufgabe |
 |---|---|
@@ -110,7 +120,7 @@ Eigene NAS-Dateien können Angaben zu Eigentümern enthalten. Der Leser übernim
 
 Einzelne Tests brauchen amtliche Testdaten in `testdaten/` oder DWG TrueView und werden sonst übersprungen.
 
-## Eigene Instanz
+### Eigene Instanz
 
 `.github/workflows/seite.yml` prüft jede Änderung und veröffentlicht `main` auf GitHub Pages. Das Impressum kommt aus drei Secrets, ohne sie wird
 nicht veröffentlicht: `BETREIBER_NAME`, `BETREIBER_ANSCHRIFT` und `BETREIBER_EMAIL`. Lokal wirken gleichnamige Umgebungsvariablen.
