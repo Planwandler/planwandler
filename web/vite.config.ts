@@ -8,7 +8,7 @@ import { erlaubteVerbindungen } from './laender.ts';
  * Der Worker steckt als Blob in der Seite, nur so gilt die Regel auch für ihn. Beim Entwickeln braucht Vite selbst Verbindungen.
  */
 const REGELN = [
-  "default-src 'none'", "script-src 'self'", "style-src 'self'", 'img-src data:', 'worker-src blob:',
+  "default-src 'none'", "script-src 'self'", "style-src 'self'", "img-src 'self' data:", 'worker-src blob:',
   `connect-src ${erlaubteVerbindungen().join(' ')}`, "base-uri 'none'", "form-action 'none'",
 ].join('; ');
 

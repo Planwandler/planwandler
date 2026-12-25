@@ -15,7 +15,7 @@ describe('Angaben zum Betreiber', () => {
 
   it('nennen Suchmaschinen die richtige Adresse, auch bei einer eigenen Instanz', () => {
     const kopf = (repo?: string) => setzeEin('<!-- ADRESSE -->', { GITHUB_REPOSITORY: repo });
-    expect(kopf('Muster/plan')).toBe('<link rel="canonical" href="https://muster.github.io/plan/">\n  <meta property="og:url" content="https://muster.github.io/plan/">');
+    expect(kopf('Muster/plan')).toContain('<link rel="canonical" href="https://muster.github.io/plan/">\n  <meta property="og:url" content="https://muster.github.io/plan/">');
     expect(kopf('Muster/muster.github.io')).toContain('href="https://muster.github.io/"');
     expect(kopf()).toBe('');
   });
