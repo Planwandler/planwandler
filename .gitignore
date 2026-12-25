@@ -1,0 +1,5 @@
+node_modules/
+dist/
+# Amtliche Testdaten und daraus erzeugte Pläne dürfen nicht verbreitet werden
+testdaten/
+ausgabe/

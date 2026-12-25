@@ -1,0 +1,1413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Erfundenes Beispiel. Ort, Namen, Nummern und Koordinaten sind ausgedacht, nichts stammt aus amtlichen Daten. -->
+<AX_Bestandsdatenauszug xmlns="http://www.adv-online.de/namespaces/adv/gid/7.1" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:wfs="http://www.opengis.net/wfs/2.0">
+<koordinatenangaben><AA_Koordinatenreferenzsystemangaben><crs xlink:href="urn:adv:crs:ETRS89_UTM32"/><anzahlDerNachkommastellen>3</anzahlDerNachkommastellen><standard>true</standard></AA_Koordinatenreferenzsystemangaben></koordinatenangaben>
+<enthaelt>
+<wfs:FeatureCollection>
+<wfs:member>
+<AX_LagebezeichnungKatalogeintrag gml:id="BEISPIEL_KATALOG_00001">
+<schluessel><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></schluessel>
+<bezeichnung>Musterstraße</bezeichnung>
+</AX_LagebezeichnungKatalogeintrag>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungOhneHausnummer gml:id="BEISPIEL_LAGE_00001">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+</AX_LagebezeichnungOhneHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungKatalogeintrag gml:id="BEISPIEL_KATALOG_00002">
+<schluessel><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00002</lage></AX_VerschluesselteLagebezeichnung></schluessel>
+<bezeichnung>Probeweg</bezeichnung>
+</AX_LagebezeichnungKatalogeintrag>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungOhneHausnummer gml:id="BEISPIEL_LAGE_00002">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00002</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+</AX_LagebezeichnungOhneHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungOhneHausnummer gml:id="BEISPIEL_LAGE_BACH">
+<lagebezeichnung><AX_Lagebezeichnung><unverschluesselt>Beispielbach</unverschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+</AX_LagebezeichnungOhneHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungOhneHausnummer gml:id="BEISPIEL_LAGE_FELD">
+<lagebezeichnung><AX_Lagebezeichnung><unverschluesselt>Erfundenes Feld</unverschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+</AX_LagebezeichnungOhneHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_40_5">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399909.796 5999992.582 399936.080 5999991.191 399960.375 5999991.425 399984.613 5999993.115 400008.705 5999996.256 400012.700 5999996.920 400036.514 6000001.738 400059.996 6000007.975 400088.754 6000017.733 400085.188 6000027.076 400062.806 6000019.293 400041.912 6000013.350 400020.724 6000008.565 399999.304 6000004.951 399975.750 6000002.359 399954.057 6000001.227 399932.335 6000001.289 399910.649 6000002.546 399909.796 5999992.582</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_LAGE_00001"/>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>40</zaehler><nenner>5</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_40_5">
+<position><gml:Point><gml:pos>400050.879 6000010.559</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_40_5"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_54">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400015.765 5999952.403 400020.211 5999953.066 400012.700 5999996.920 400008.705 5999996.256 400015.765 5999952.403</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_LAGE_00002"/>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>54</zaehler></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_54">
+<position><gml:Point><gml:pos>400015.948 5999965.016</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_54"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_60">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399905.789 5999945.753 399912.595 5999945.898 399919.386 5999946.095 399926.160 5999946.299 399932.919 5999946.470 399935.170 5999946.514 399939.667 5999946.578 399946.410 5999946.607 399953.155 5999946.552 399959.908 5999946.425 399962.162 5999946.370 399966.674 5999946.247 399973.457 5999946.055 399980.256 5999945.891 399987.069 5999945.804 399989.342 5999945.801 399993.890 5999945.844 400000.711 5999946.060 400007.520 5999946.493 400014.306 5999947.179 400016.560 5999947.467 400021.056 5999948.137 400027.759 5999949.379 400034.406 5999950.898 400040.991 5999952.678 400047.512 5999954.687 400053.972 5999956.886 400060.375 5999959.230 400066.732 5999961.669 400073.055 5999964.154 400079.360 5999966.641 400085.662 5999969.093 400091.973 5999971.484 400098.307 5999973.798 400104.670 5999976.034 400102.887 5999980.706 400096.594 5999978.496 400090.331 5999976.207 400084.090 5999973.840 400077.861 5999971.411 400071.627 5999968.946 400065.376 5999966.482 400059.091 5999964.063 400052.761 5999961.738 400046.374 5999959.556 400039.926 5999957.563 400033.414 5999955.799 400026.841 5999954.294 400020.211 5999953.066 400015.765 5999952.403 400013.535 5999952.119 400006.824 5999951.445 400000.089 5999951.021 399993.343 5999950.814 399988.845 5999950.776 399986.597 5999950.782 399979.858 5999950.875 399973.134 5999951.045 399966.426 5999951.241 399961.963 5999951.366 399959.735 5999951.422 399953.057 5999951.551 399946.387 5999951.607 399939.719 5999951.578 399935.271 5999951.513 399933.046 5999951.468 399926.362 5999951.295 399919.663 5999951.087 399912.947 5999950.885 399906.215 5999950.735 399905.789 5999945.753</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>60</zaehler></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_60">
+<position><gml:Point><gml:pos>400082.787 5999970.659</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_60"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_39">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399913.634 6000037.418 399933.398 6000036.273 399953.195 6000036.216 399972.966 6000037.248 399994.433 6000039.611 400013.955 6000042.904 400033.266 6000047.265 400052.308 6000052.682 400072.707 6000059.775 400063.792 6000083.131 400044.810 6000076.531 400027.090 6000071.491 400009.120 6000067.432 399990.954 6000064.367 399970.977 6000062.169 399952.580 6000061.209 399934.157 6000061.262 399915.765 6000062.327 399913.634 6000037.418</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>39</zaehler></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_39">
+<position><gml:Point><gml:pos>400045.093 6000064.059</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_39"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_61_2">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399903.657 5999920.845 399934.613 5999919.206 399963.228 5999919.482 399991.774 5999921.472 400020.150 5999925.171 400024.855 5999925.953 400052.902 5999931.628 400080.559 5999938.974 400114.429 5999950.467 400104.670 5999976.034 400098.307 5999973.798 400091.973 5999971.484 400085.662 5999969.093 400079.360 5999966.641 400073.055 5999964.154 400066.732 5999961.669 400060.375 5999959.230 400053.972 5999956.886 400047.512 5999954.687 400040.991 5999952.678 400034.406 5999950.898 400027.759 5999949.379 400021.056 5999948.137 400016.560 5999947.467 400014.306 5999947.179 400007.520 5999946.493 400000.711 5999946.060 399993.890 5999945.844 399989.342 5999945.801 399987.069 5999945.804 399980.256 5999945.891 399973.457 5999946.055 399966.674 5999946.247 399962.162 5999946.370 399959.908 5999946.425 399953.155 5999946.552 399946.410 5999946.607 399939.667 5999946.578 399935.170 5999946.514 399932.919 5999946.470 399926.160 5999946.299 399919.386 5999946.095 399912.595 5999945.898 399905.789 5999945.753 399903.657 5999920.845</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>61</zaehler><nenner>2</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_61_2">
+<position><gml:Point><gml:pos>400077.132 5999950.474</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_61_2"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_41_1">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399910.649 6000002.546 399932.335 6000001.289 399933.398 6000036.273 399913.634 6000037.418 399910.649 6000002.546</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>41</zaehler><nenner>1</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_41_1">
+<position><gml:Point><gml:pos>399923.074 6000029.223</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_41_1"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_41_2">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399932.335 6000001.289 399954.057 6000001.227 399953.195 6000036.216 399933.398 6000036.273 399932.335 6000001.289</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>41</zaehler><nenner>2</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_41_2">
+<position><gml:Point><gml:pos>399943.275 6000028.609</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_41_2"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_42">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399954.057 6000001.227 399975.750 6000002.359 399972.966 6000037.248 399953.195 6000036.216 399954.057 6000001.227</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>42</zaehler></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_42">
+<position><gml:Point><gml:pos>399963.479 6000029.106</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_42"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_43_3">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399975.750 6000002.359 399999.304 6000004.951 399994.433 6000039.611 399972.966 6000037.248 399975.750 6000002.359</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>43</zaehler><nenner>3</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_43_3">
+<position><gml:Point><gml:pos>399984.538 6000030.813</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_43_3"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_43_4">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399999.304 6000004.951 400020.724 6000008.565 400013.955 6000042.904 399994.433 6000039.611 399999.304 6000004.951</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>43</zaehler><nenner>4</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_43_4">
+<position><gml:Point><gml:pos>400005.464 6000033.728</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_43_4"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_44_1">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400020.724 6000008.565 400041.912 6000013.350 400033.266 6000047.265 400013.955 6000042.904 400020.724 6000008.565</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>44</zaehler><nenner>1</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_44_1">
+<position><gml:Point><gml:pos>400025.293 6000037.636</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_44_1"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_44_2">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400041.912 6000013.350 400062.806 6000019.293 400052.308 6000052.682 400033.266 6000047.265 400041.912 6000013.350</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>44</zaehler><nenner>2</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_44_2">
+<position><gml:Point><gml:pos>400044.876 6000042.629</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_44_2"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_45">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400062.806 6000019.293 400085.188 6000027.076 400072.707 6000059.775 400052.308 6000052.682 400062.806 6000019.293</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>45</zaehler></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_45">
+<position><gml:Point><gml:pos>400065.024 6000048.991</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_45"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_51">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399906.215 5999950.735 399912.947 5999950.885 399919.663 5999951.087 399926.362 5999951.295 399933.046 5999951.468 399935.271 5999951.513 399936.080 5999991.191 399909.796 5999992.582 399906.215 5999950.735</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>51</zaehler></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_51">
+<position><gml:Point><gml:pos>399921.341 5999961.715</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_51"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_52_1">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399935.271 5999951.513 399939.719 5999951.578 399946.387 5999951.607 399953.057 5999951.551 399959.735 5999951.422 399961.963 5999951.366 399960.375 5999991.425 399936.080 5999991.191 399935.271 5999951.513</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>52</zaehler><nenner>1</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_52_1">
+<position><gml:Point><gml:pos>399948.518 5999961.127</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_52_1"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_52_2">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399961.963 5999951.366 399966.426 5999951.241 399973.134 5999951.045 399979.858 5999950.875 399986.597 5999950.782 399988.845 5999950.776 399984.613 5999993.115 399960.375 5999991.425 399961.963 5999951.366</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>52</zaehler><nenner>2</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_52_2">
+<position><gml:Point><gml:pos>399974.594 5999962.161</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_52_2"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_53_7">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399988.845 5999950.776 399993.343 5999950.814 400000.089 5999951.021 400006.824 5999951.445 400013.535 5999952.119 400015.765 5999952.403 400008.705 5999996.256 399984.613 5999993.115 399988.845 5999950.776</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>53</zaehler><nenner>7</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_53_7">
+<position><gml:Point><gml:pos>399993.004 5999963.839</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_53_7"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_55_1">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400020.211 5999953.066 400026.841 5999954.294 400033.414 5999955.799 400039.926 5999957.563 400046.374 5999959.556 400036.514 6000001.738 400012.700 5999996.920 400020.211 5999953.066</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>55</zaehler><nenner>1</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_55_1">
+<position><gml:Point><gml:pos>400030.593 5999969.746</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_55_1"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_55_2">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400046.374 5999959.556 400052.761 5999961.738 400059.091 5999964.063 400065.376 5999966.482 400071.627 5999968.946 400059.996 6000007.975 400036.514 6000001.738 400046.374 5999959.556</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>55</zaehler><nenner>2</nenner></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_55_2">
+<position><gml:Point><gml:pos>400056.004 5999975.686</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_55_2"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Flurstueck gml:id="BEISPIEL_FLURSTUECK_56">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400071.627 5999968.946 400077.861 5999971.411 400084.090 5999973.840 400090.331 5999976.207 400096.594 5999978.496 400102.887 5999980.706 400088.754 6000017.733 400059.996 6000007.975 400071.627 5999968.946</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<flurstuecksnummer><AX_Flurstuecksnummer><zaehler>56</zaehler></AX_Flurstuecksnummer></flurstuecksnummer>
+</AX_Flurstueck>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_NUMMER_56">
+<position><gml:Point><gml:pos>400084.106 5999984.175</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>ZAE_NEN</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_FLURSTUECK_56"/>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Wohnbauflaeche gml:id="BEISPIEL_NUTZUNG_WOHNEN_NORD">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399910.649 6000002.546 399932.335 6000001.289 399954.057 6000001.227 399975.750 6000002.359 399999.304 6000004.951 400020.724 6000008.565 400041.912 6000013.350 400062.806 6000019.293 400085.188 6000027.076 400072.707 6000059.775 400052.308 6000052.682 400033.266 6000047.265 400013.955 6000042.904 399994.433 6000039.611 399972.966 6000037.248 399953.195 6000036.216 399933.398 6000036.273 399913.634 6000037.418 399910.649 6000002.546</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_Wohnbauflaeche>
+</wfs:member>
+<wfs:member>
+<AX_Wohnbauflaeche gml:id="BEISPIEL_NUTZUNG_WOHNEN_SUEDWEST">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399906.215 5999950.735 399912.947 5999950.885 399919.663 5999951.087 399926.362 5999951.295 399933.046 5999951.468 399935.271 5999951.513 399939.719 5999951.578 399946.387 5999951.607 399953.057 5999951.551 399959.735 5999951.422 399961.963 5999951.366 399966.426 5999951.241 399973.134 5999951.045 399979.858 5999950.875 399986.597 5999950.782 399988.845 5999950.776 399993.343 5999950.814 400000.089 5999951.021 400006.824 5999951.445 400013.535 5999952.119 400015.765 5999952.403 400008.705 5999996.256 399984.613 5999993.115 399960.375 5999991.425 399936.080 5999991.191 399909.796 5999992.582 399906.215 5999950.735</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_Wohnbauflaeche>
+</wfs:member>
+<wfs:member>
+<AX_Wohnbauflaeche gml:id="BEISPIEL_NUTZUNG_WOHNEN_SUEDOST">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400020.211 5999953.066 400026.841 5999954.294 400033.414 5999955.799 400039.926 5999957.563 400046.374 5999959.556 400052.761 5999961.738 400059.091 5999964.063 400065.376 5999966.482 400071.627 5999968.946 400077.861 5999971.411 400084.090 5999973.840 400090.331 5999976.207 400096.594 5999978.496 400102.887 5999980.706 400088.754 6000017.733 400059.996 6000007.975 400036.514 6000001.738 400012.700 5999996.920 400020.211 5999953.066</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_Wohnbauflaeche>
+</wfs:member>
+<wfs:member>
+<AX_Strassenverkehr gml:id="BEISPIEL_NUTZUNG_STRASSE">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399909.796 5999992.582 399936.080 5999991.191 399960.375 5999991.425 399984.613 5999993.115 400008.705 5999996.256 400012.700 5999996.920 400036.514 6000001.738 400059.996 6000007.975 400088.754 6000017.733 400085.188 6000027.076 400062.806 6000019.293 400041.912 6000013.350 400020.724 6000008.565 399999.304 6000004.951 399975.750 6000002.359 399954.057 6000001.227 399932.335 6000001.289 399910.649 6000002.546 399909.796 5999992.582</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_Strassenverkehr>
+</wfs:member>
+<wfs:member>
+<AX_Weg gml:id="BEISPIEL_NUTZUNG_WEG">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400015.765 5999952.403 400020.211 5999953.066 400012.700 5999996.920 400008.705 5999996.256 400015.765 5999952.403</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_Weg>
+</wfs:member>
+<wfs:member>
+<AX_Fliessgewaesser gml:id="BEISPIEL_NUTZUNG_BACH">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399905.789 5999945.753 399912.595 5999945.898 399919.386 5999946.095 399926.160 5999946.299 399932.919 5999946.470 399935.170 5999946.514 399939.667 5999946.578 399946.410 5999946.607 399953.155 5999946.552 399959.908 5999946.425 399962.162 5999946.370 399966.674 5999946.247 399973.457 5999946.055 399980.256 5999945.891 399987.069 5999945.804 399989.342 5999945.801 399993.890 5999945.844 400000.711 5999946.060 400007.520 5999946.493 400014.306 5999947.179 400016.560 5999947.467 400021.056 5999948.137 400027.759 5999949.379 400034.406 5999950.898 400040.991 5999952.678 400047.512 5999954.687 400053.972 5999956.886 400060.375 5999959.230 400066.732 5999961.669 400073.055 5999964.154 400079.360 5999966.641 400085.662 5999969.093 400091.973 5999971.484 400098.307 5999973.798 400104.670 5999976.034 400102.887 5999980.706 400096.594 5999978.496 400090.331 5999976.207 400084.090 5999973.840 400077.861 5999971.411 400071.627 5999968.946 400065.376 5999966.482 400059.091 5999964.063 400052.761 5999961.738 400046.374 5999959.556 400039.926 5999957.563 400033.414 5999955.799 400026.841 5999954.294 400020.211 5999953.066 400015.765 5999952.403 400013.535 5999952.119 400006.824 5999951.445 400000.089 5999951.021 399993.343 5999950.814 399988.845 5999950.776 399986.597 5999950.782 399979.858 5999950.875 399973.134 5999951.045 399966.426 5999951.241 399961.963 5999951.366 399959.735 5999951.422 399953.057 5999951.551 399946.387 5999951.607 399939.719 5999951.578 399935.271 5999951.513 399933.046 5999951.468 399926.362 5999951.295 399919.663 5999951.087 399912.947 5999950.885 399906.215 5999950.735 399905.789 5999945.753</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_Fliessgewaesser>
+</wfs:member>
+<wfs:member>
+<AX_Landwirtschaft gml:id="BEISPIEL_NUTZUNG_ACKER">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399913.634 6000037.418 399933.398 6000036.273 399953.195 6000036.216 399972.966 6000037.248 399994.433 6000039.611 400013.955 6000042.904 400033.266 6000047.265 400052.308 6000052.682 400072.707 6000059.775 400063.792 6000083.131 400044.810 6000076.531 400027.090 6000071.491 400009.120 6000067.432 399990.954 6000064.367 399970.977 6000062.169 399952.580 6000061.209 399934.157 6000061.262 399915.765 6000062.327 399913.634 6000037.418</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_Landwirtschaft>
+</wfs:member>
+<wfs:member>
+<AX_Landwirtschaft gml:id="BEISPIEL_NUTZUNG_WIESE">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399903.657 5999920.845 399934.613 5999919.206 399963.228 5999919.482 399991.774 5999921.472 400020.150 5999925.171 400024.855 5999925.953 400052.902 5999931.628 400080.559 5999938.974 400114.429 5999950.467 400104.670 5999976.034 400098.307 5999973.798 400091.973 5999971.484 400085.662 5999969.093 400079.360 5999966.641 400073.055 5999964.154 400066.732 5999961.669 400060.375 5999959.230 400053.972 5999956.886 400047.512 5999954.687 400040.991 5999952.678 400034.406 5999950.898 400027.759 5999949.379 400021.056 5999948.137 400016.560 5999947.467 400014.306 5999947.179 400007.520 5999946.493 400000.711 5999946.060 399993.890 5999945.844 399989.342 5999945.801 399987.069 5999945.804 399980.256 5999945.891 399973.457 5999946.055 399966.674 5999946.247 399962.162 5999946.370 399959.908 5999946.425 399953.155 5999946.552 399946.410 5999946.607 399939.667 5999946.578 399935.170 5999946.514 399932.919 5999946.470 399926.160 5999946.299 399919.386 5999946.095 399912.595 5999945.898 399905.789 5999945.753 399903.657 5999920.845</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_Landwirtschaft>
+</wfs:member>
+<wfs:member>
+<AX_WegPfadSteig gml:id="BEISPIEL_FUSSWEG">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400018.011 5999947.046 400019.350 5999945.247 400020.664 5999943.445 400021.920 5999941.635 400023.087 5999939.813 400024.137 5999937.971 400025.045 5999936.105 400025.789 5999934.211 400026.355 5999932.286 400026.734 5999930.328 400026.922 5999928.337 400026.921 5999926.312 400028.800 5999926.646 400028.792 5999928.671 400028.597 5999930.662 400028.210 5999932.618 400027.636 5999934.541 400026.884 5999936.432 400025.969 5999938.294 400024.912 5999940.131 400023.737 5999941.949 400022.474 5999943.754 400021.153 5999945.550 400019.806 5999947.345 400018.011 5999947.046</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_WegPfadSteig>
+</wfs:member>
+<wfs:member>
+<AX_BauwerkImVerkehrsbereich gml:id="BEISPIEL_STEG">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400017.561 5999946.973 400020.255 5999947.420 400019.221 5999953.533 400016.564 5999953.092 400017.561 5999946.973</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<bauwerksfunktion>1800</bauwerksfunktion>
+</AX_BauwerkImVerkehrsbereich>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_2">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>2</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_2">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399915.783 6000007.107 399926.764 6000006.471 399927.343 6000016.454 399916.361 6000017.090 399915.783 6000007.107</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_2"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_2">
+<position><gml:Point><gml:pos>399921.366 6000008.386</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_2"/>
+<drehwinkel uom="urn:adv:uom:rad">-0.0579</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_NEBENGEBAEUDE_1">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399927.878 6000008.410 399931.372 6000008.207 399931.719 6000014.197 399928.225 6000014.400 399927.878 6000008.410</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<gebaeudefunktion>2463</gebaeudefunktion>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_4">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>4</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_4">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399936.209 6000005.629 399948.209 6000005.594 399948.230 6000013.094 399943.230 6000013.109 399943.245 6000018.109 399936.245 6000018.129 399936.209 6000005.629</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_4"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>1</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_4">
+<position><gml:Point><gml:pos>399942.213 6000007.212</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_4"/>
+<drehwinkel uom="urn:adv:uom:rad">-0.0029</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_6">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>6</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_6">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399958.208 6000006.328 399968.197 6000006.799 399967.679 6000017.787 399957.690 6000017.316 399958.208 6000006.328</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_6"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_6">
+<position><gml:Point><gml:pos>399963.127 6000008.162</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_6"/>
+<drehwinkel uom="urn:adv:uom:rad">0.0471</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_NEBENGEBAEUDE_2">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399969.466 6000019.906 399973.461 6000020.114 399973.304 6000023.110 399969.310 6000022.902 399969.466 6000019.906</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<gebaeudefunktion>2463</gebaeudefunktion>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_8">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>8</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_8">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399979.932 6000008.677 399992.854 6000010.099 399991.869 6000019.045 399978.947 6000017.623 399979.932 6000008.677</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_8"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>1</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_8">
+<position><gml:Point><gml:pos>399986.218 6000010.978</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_8"/>
+<drehwinkel uom="urn:adv:uom:rad">0.1096</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_10">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>10</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_10">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400010.927 6000011.730 400019.757 6000013.470 400017.629 6000024.263 400008.799 6000022.522 400010.927 6000011.730</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_10"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_10">
+<position><gml:Point><gml:pos>400015.032 6000014.170</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_10"/>
+<drehwinkel uom="urn:adv:uom:rad">0.1946</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_12">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>12</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_12">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400019.757 6000013.470 400028.587 6000015.211 400026.459 6000026.003 400017.629 6000024.263 400019.757 6000013.470</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_12"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_12">
+<position><gml:Point><gml:pos>400023.862 6000015.911</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_12"/>
+<drehwinkel uom="urn:adv:uom:rad">0.1946</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_NEBENGEBAEUDE_3">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400002.305 6000010.377 400005.756 6000010.959 400004.758 6000016.875 400001.306 6000016.293 400002.305 6000010.377</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<gebaeudefunktion>2463</gebaeudefunktion>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_14">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>14</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_14">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400044.780 6000019.209 400056.322 6000022.492 400053.586 6000032.111 400042.044 6000028.828 400044.780 6000019.209</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_14"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_14">
+<position><gml:Point><gml:pos>400050.113 6000022.390</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_14"/>
+<drehwinkel uom="urn:adv:uom:rad">0.2771</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_16">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>16</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_16">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400065.801 6000025.440 400079.025 6000030.038 400075.084 6000041.373 400061.860 6000036.775 400065.801 6000025.440</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_16"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>3</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_16">
+<position><gml:Point><gml:pos>400071.888 6000029.251</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_16"/>
+<drehwinkel uom="urn:adv:uom:rad">0.3346</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_1">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>1</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_1">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399915.091 5999976.066 399928.073 5999975.378 399928.654 5999986.363 399915.672 5999987.050 399915.091 5999976.066</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_1"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_1">
+<position><gml:Point><gml:pos>399922.079 5999985.109</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_1"/>
+<drehwinkel uom="urn:adv:uom:rad">-0.0529</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_3">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>3</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_3">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399941.374 5999976.059 399952.374 5999976.165 399952.277 5999986.165 399941.278 5999986.059 399941.374 5999976.059</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_3"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>1</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_3">
+<position><gml:Point><gml:pos>399946.793 5999984.512</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_3"/>
+<drehwinkel uom="urn:adv:uom:rad">0.0096</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_NEBENGEBAEUDE_4">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399954.845 5999979.189 399958.344 5999979.223 399958.287 5999985.223 399954.787 5999985.189 399954.845 5999979.189</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<gebaeudefunktion>2463</gebaeudefunktion>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_5">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>5</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_5">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399966.706 5999974.643 399973.689 5999975.130 399973.481 5999978.122 399980.464 5999978.609 399979.838 5999987.588 399965.871 5999986.614 399966.706 5999974.643</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_5"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_5">
+<position><gml:Point><gml:pos>399972.966 5999985.505</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_5"/>
+<drehwinkel uom="urn:adv:uom:rad">0.0696</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_7">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>7</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_7">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>399991.551 5999979.718 400003.450 5999981.269 400002.287 5999990.193 399990.388 5999988.642 399991.551 5999979.718</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_7"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_7">
+<position><gml:Point><gml:pos>399996.544 5999987.831</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_7"/>
+<drehwinkel uom="urn:adv:uom:rad">0.1296</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_7a">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>7a</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_7a">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400001.467 5999960.823 400009.389 5999961.936 400008.275 5999969.858 400000.353 5999968.745 400001.467 5999960.823</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_7a"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>1</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_7a">
+<position><gml:Point><gml:pos>400004.537 5999967.717</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_7a"/>
+<drehwinkel uom="urn:adv:uom:rad">0.1396</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_9">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>9</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_9">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400020.757 5999983.060 400031.539 5999985.241 400029.556 5999995.043 400018.774 5999992.861 400020.757 5999983.060</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_9"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>1</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_9">
+<position><gml:Point><gml:pos>400024.482 5999992.384</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_9"/>
+<drehwinkel uom="urn:adv:uom:rad">0.1996</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_11">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>11</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_11">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400045.644 5999987.420 400057.242 5999990.500 400054.418 6000001.132 400042.820 5999998.051 400045.644 5999987.420</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_11"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_11">
+<position><gml:Point><gml:pos>400049.030 5999998.045</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_11"/>
+<drehwinkel uom="urn:adv:uom:rad">0.2596</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_LagebezeichnungMitHausnummer gml:id="BEISPIEL_HAUSNUMMER_13">
+<lagebezeichnung><AX_Lagebezeichnung><verschluesselt><AX_VerschluesselteLagebezeichnung><land>99</land><regierungsbezirk>9</regierungsbezirk><kreis>99</kreis><gemeinde>999</gemeinde><lage>00001</lage></AX_VerschluesselteLagebezeichnung></verschluesselt></AX_Lagebezeichnung></lagebezeichnung>
+<hausnummer>13</hausnummer>
+</AX_LagebezeichnungMitHausnummer>
+</wfs:member>
+<wfs:member>
+<AX_Gebaeude gml:id="BEISPIEL_HAUS_13">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400071.085 5999994.541 400084.343 5999999.040 400080.808 6000009.456 400067.551 6000004.958 400071.085 5999994.541</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<zeigtAuf xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_13"/>
+<gebaeudefunktion>1000</gebaeudefunktion>
+<anzahlDerOberirdischenGeschosse>2</anzahlDerOberirdischenGeschosse>
+</AX_Gebaeude>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_HAUSNUMMERNTEXT_13">
+<position><gml:Point><gml:pos>400074.693 6000005.692</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>HNR</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_HAUSNUMMER_13"/>
+<drehwinkel uom="urn:adv:uom:rad">0.3271</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AX_Bauteil gml:id="BEISPIEL_WINTERGARTEN">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400078.661 5999997.112 400084.343 5999999.040 400083.218 6000002.354 400077.536 6000000.426 400078.661 5999997.112</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+</AX_Bauteil>
+</wfs:member>
+<wfs:member>
+<AX_SonstigesBauwerkOderSonstigeEinrichtung gml:id="BEISPIEL_CARPORT">
+<position><gml:Surface><gml:patches><gml:PolygonPatch><gml:exterior><gml:Ring><gml:curveMember><gml:Curve><gml:segments><gml:LineStringSegment><gml:posList>400057.537 5999995.234 400060.919 5999996.133 400059.379 6000001.932 400055.996 6000001.033 400057.537 5999995.234</gml:posList></gml:LineStringSegment></gml:segments></gml:Curve></gml:curveMember></gml:Ring></gml:exterior></gml:PolygonPatch></gml:patches></gml:Surface></position>
+<bauwerksfunktion>1610</bauwerksfunktion>
+</AX_SonstigesBauwerkOderSonstigeEinrichtung>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_STRASSENNAME">
+<position><gml:Point><gml:pos>399976.148 5999997.375</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>Strasse</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_LAGE_00001"/>
+<drehwinkel uom="urn:adv:uom:rad">0.0796</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_WEGNAME">
+<position><gml:Point><gml:pos>400013.162 5999981.786</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>Weg</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_LAGE_00002"/>
+<drehwinkel uom="urn:adv:uom:rad">1.7354</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_BACHNAME">
+<position><gml:Point><gml:pos>399948.634 5999949.097</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>Fliessgewaesser</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_LAGE_BACH"/>
+<drehwinkel uom="urn:adv:uom:rad">-0.0081</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AP_PTO gml:id="BEISPIEL_FELDNAME">
+<position><gml:Point><gml:pos>399984.133 6000050.391</gml:pos></gml:Point></position>
+<skalierung>1</skalierung>
+<horizontaleAusrichtung>zentrisch</horizontaleAusrichtung>
+<vertikaleAusrichtung>Mitte</vertikaleAusrichtung>
+<art>Gewanne</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_LAGE_FELD"/>
+<drehwinkel uom="urn:adv:uom:rad">0.1146</drehwinkel>
+</AP_PTO>
+</wfs:member>
+<wfs:member>
+<AP_PPO gml:id="BEISPIEL_FLIESSPFEIL_1">
+<position><gml:Point><gml:pos>399984.573 5999948.311</gml:pos></gml:Point></position>
+<art>Fließpfeil</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_NUTZUNG_BACH"/>
+<drehwinkel uom="urn:adv:uom:rad">-0.0234</drehwinkel>
+</AP_PPO>
+</wfs:member>
+<wfs:member>
+<AP_PPO gml:id="BEISPIEL_FLIESSPFEIL_2">
+<position><gml:Point><gml:pos>400051.232 5999958.563</gml:pos></gml:Point></position>
+<art>Fließpfeil</art>
+<dientZurDarstellungVon xlink:href="urn:adv:oid:BEISPIEL_NUTZUNG_BACH"/>
+<drehwinkel uom="urn:adv:uom:rad">0.3450</drehwinkel>
+</AP_PPO>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_1">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_1">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_1"/>
+<position><gml:Point><gml:pos>399910.649 6000002.546</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_2">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_2">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_2"/>
+<position><gml:Point><gml:pos>399932.335 6000001.289</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_3">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_3">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_3"/>
+<position><gml:Point><gml:pos>399954.057 6000001.227</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_4">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_4">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_4"/>
+<position><gml:Point><gml:pos>399975.750 6000002.359</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_5">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_5">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_5"/>
+<position><gml:Point><gml:pos>399999.304 6000004.951</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_6">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_6">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_6"/>
+<position><gml:Point><gml:pos>400020.724 6000008.565</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_7">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_7">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_7"/>
+<position><gml:Point><gml:pos>400041.912 6000013.350</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_8">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_8">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_8"/>
+<position><gml:Point><gml:pos>400062.806 6000019.293</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_9">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_9">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_9"/>
+<position><gml:Point><gml:pos>400085.188 6000027.076</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_10">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_10">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_10"/>
+<position><gml:Point><gml:pos>399913.634 6000037.418</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_11">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_11">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_11"/>
+<position><gml:Point><gml:pos>399933.398 6000036.273</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_12">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_12">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_12"/>
+<position><gml:Point><gml:pos>399953.195 6000036.216</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_13">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_13">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_13"/>
+<position><gml:Point><gml:pos>399972.966 6000037.248</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_14">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_14">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_14"/>
+<position><gml:Point><gml:pos>399994.433 6000039.611</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_15">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_15">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_15"/>
+<position><gml:Point><gml:pos>400013.955 6000042.904</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_16">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_16">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_16"/>
+<position><gml:Point><gml:pos>400033.266 6000047.265</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_17">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_17">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_17"/>
+<position><gml:Point><gml:pos>400052.308 6000052.682</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_18">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_18">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_18"/>
+<position><gml:Point><gml:pos>400072.707 6000059.775</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_19">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_19">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_19"/>
+<position><gml:Point><gml:pos>399909.796 5999992.582</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_20">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_20">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_20"/>
+<position><gml:Point><gml:pos>399936.080 5999991.191</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_21">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_21">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_21"/>
+<position><gml:Point><gml:pos>399960.375 5999991.425</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_22">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_22">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_22"/>
+<position><gml:Point><gml:pos>399984.613 5999993.115</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_23">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_23">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_23"/>
+<position><gml:Point><gml:pos>400008.705 5999996.256</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_24">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_24">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_24"/>
+<position><gml:Point><gml:pos>400012.700 5999996.920</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_25">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_25">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_25"/>
+<position><gml:Point><gml:pos>400036.514 6000001.738</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_26">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_26">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_26"/>
+<position><gml:Point><gml:pos>400059.996 6000007.975</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_27">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_27">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_27"/>
+<position><gml:Point><gml:pos>400088.754 6000017.733</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_28">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_28">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_28"/>
+<position><gml:Point><gml:pos>399915.765 6000062.327</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_29">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_29">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_29"/>
+<position><gml:Point><gml:pos>400063.792 6000083.131</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_30">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_30">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_30"/>
+<position><gml:Point><gml:pos>399903.657 5999920.845</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_31">
+<abmarkung_Marke>1110</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_31">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_31"/>
+<position><gml:Point><gml:pos>400114.429 5999950.467</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_32">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_32">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_32"/>
+<position><gml:Point><gml:pos>399906.215 5999950.735</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_33">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_33">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_33"/>
+<position><gml:Point><gml:pos>399935.271 5999951.513</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_34">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_34">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_34"/>
+<position><gml:Point><gml:pos>399961.963 5999951.366</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_35">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_35">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_35"/>
+<position><gml:Point><gml:pos>399988.845 5999950.776</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_36">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_36">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_36"/>
+<position><gml:Point><gml:pos>400015.765 5999952.403</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_37">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_37">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_37"/>
+<position><gml:Point><gml:pos>400020.211 5999953.066</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_38">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_38">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_38"/>
+<position><gml:Point><gml:pos>400046.374 5999959.556</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_39">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_39">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_39"/>
+<position><gml:Point><gml:pos>400071.627 5999968.946</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_40">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_40">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_40"/>
+<position><gml:Point><gml:pos>400102.887 5999980.706</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_41">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_41">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_41"/>
+<position><gml:Point><gml:pos>399905.789 5999945.753</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+<wfs:member>
+<AX_Grenzpunkt gml:id="BEISPIEL_GRENZPUNKT_42">
+<abmarkung_Marke>1700</abmarkung_Marke>
+</AX_Grenzpunkt>
+</wfs:member>
+<wfs:member>
+<AX_PunktortTA gml:id="BEISPIEL_PUNKTORT_42">
+<istTeilVon xlink:href="urn:adv:oid:BEISPIEL_GRENZPUNKT_42"/>
+<position><gml:Point><gml:pos>400104.670 5999976.034</gml:pos></gml:Point></position>
+<kartendarstellung>true</kartendarstellung>
+</AX_PunktortTA>
+</wfs:member>
+</wfs:FeatureCollection>
+</enthaelt>
+</AX_Bestandsdatenauszug>

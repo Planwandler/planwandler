@@ -1,0 +1,66 @@
+name: Prüfen und veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run typecheck
+      - run: npm run web:bauen
+
+  veroeffentlichen:
+    needs: pruefen
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.ablage.outputs.page_url }}
+    # Eine laufende Veröffentlichung nicht mittendrin abbrechen.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    env:
+      BETREIBER_NAME: ${{ secrets.BETREIBER_NAME }}
+      BETREIBER_ANSCHRIFT: ${{ secrets.BETREIBER_ANSCHRIFT }}
+      BETREIBER_EMAIL: ${{ secrets.BETREIBER_EMAIL }}
+    steps:
+      - name: Impressum vollständig?
+        run: |
+          for angabe in BETREIBER_NAME BETREIBER_ANSCHRIFT BETREIBER_EMAIL; do
+            if [ -z "${!angabe}" ]; then
+              echo "::error::Das Secret $angabe fehlt. Ohne Impressum wird die Seite nicht veröffentlicht."
+              exit 1
+            fi
+          done
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - run: npm run web:bauen
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: ablage
+        uses: actions/deploy-pages@v5

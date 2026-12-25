@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Kostenloser Lageplan als DXF: Bundesland und Adresse wählen oder eine eigene NAS-Datei öffnen.">
+  <title>Planwandler: Lageplan als DXF</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./stil.css">
+</head>
+<body>
+  <div class="tapete" aria-hidden="true"><span></span><span class="rechts"></span><span class="hinten"></span><span class="hinten rechts"></span></div>
+  <main>
+    <div class="bedienung">
+      <header>
+        <h1>Planwandler</h1>
+        <p>Macht aus Katasterdaten einen beschrifteten Lageplan als DXF.</p>
+      </header>
+
+      <form id="adresssuche" class="adresssuche" autocomplete="off">
+        <label class="zeile">Bundesland
+          <select id="land"></select>
+        </label>
+        <p id="ohne-abruf" class="leise" role="status" hidden></p>
+        <div id="mit-abruf">
+          <label for="adresse"><span class="nur-start">Adresse</span><span class="nur-plan">Andere Adresse</span></label>
+          <div class="eingabezeile">
+            <div id="adresswahl" class="suche">
+              <input id="adresse" type="search" role="combobox" aria-expanded="false" aria-controls="orte" aria-autocomplete="list" aria-describedby="adresse-hilfe"
+                required maxlength="200" autocomplete="off" spellcheck="false" enterkeyhint="go">
+              <ul id="orte" role="listbox" aria-label="Vorschläge" hidden></ul>
+              <p class="nur-vorlesen" role="status"></p>
+            </div>
+            <button id="laden" type="submit">Plan laden</button>
+          </div>
+          <label class="zeile">Umgebung
+            <select id="umgebung">
+              <option value="100">100 × 100 m</option>
+              <option value="200" selected>200 × 200 m</option>
+              <option value="300">300 × 300 m</option>
+            </select>
+          </label>
+          <p id="adresse-hilfe" class="leise">Ab dem dritten Buchstaben erscheinen Vorschläge. Dafür fragt dein Browser direkt beim Land <span id="landesname"></span> an und überträgt, was du eintippst, danach die Lage des Hauses.<span id="wartezeit"></span></p>
+        </div>
+      </form>
+
+      <section id="stand" hidden>
+        <p id="meldung" role="status"></p>
+        <progress id="fortschritt" max="1" value="0" aria-label="Fortschritt"></progress>
+      </section>
+
+      <p id="fehler" class="fehler" role="alert" hidden></p>
+
+      <section id="vorschlaege" class="liste" hidden>
+        <h2>Welches Haus meinst du?</h2>
+        <ul id="haeuser"></ul>
+      </section>
+
+      <p class="oder nur-start">oder eine eigene Datei, aus jedem Bundesland</p>
+
+      <label id="ablage" class="ablage">
+        <input id="datei" type="file" accept=".xml,.zip">
+        <strong><span class="fuer-maus">NAS-Datei hier ablegen</span><span class="nur-finger">NAS-Datei auswählen</span></strong>
+        <span class="endungen"><span class="fuer-maus">oder klicken und auswählen (.xml oder .zip)</span><span class="nur-finger">Endung .xml oder .zip</span></span>
+      </label>
+      <p class="leise">Die Datei bleibt auf deinem Gerät. Sie wird nicht hochgeladen.</p>
+
+      <div id="probieren" class="probieren">
+        <button id="beispiel" type="button" aria-describedby="beispiel-hilfe">Beispiel ansehen</button>
+        <span id="beispiel-hilfe" class="leise">Nur mal ausprobieren? Ort und Namen im Beispiel sind erfunden.</span>
+      </div>
+
+      <section id="auswahl" class="liste" hidden>
+        <h2>Welche Datei soll umgewandelt werden?</h2>
+        <p>Das Archiv enthält mehrere XML-Dateien.</p>
+        <ul id="archivdateien"></ul>
+      </section>
+
+      <section id="erklaerung" class="erklaerung">
+        <h2>Woher bekomme ich eine NAS-Datei?</h2>
+        <p>Für diese Länder brauchst du keine, dort reicht die Adresse: <span id="laenderliste"></span>. Sonst bekommst du sie vom Katasteramt oder von der Vermessungsverwaltung deines Bundeslandes. Manche Länder bieten die Daten auch zum
+          Herunterladen an. Frag nach einem „Bestandsdatenauszug im Format NAS, GeoInfoDok 7“. Angaben zu Eigentümern
+          brauchst du dafür nicht.</p>
+        <h2>Ist das ein amtlicher Lageplan?</h2>
+        <p>Nein. Der Plan hilft beim Entwerfen, ersetzt aber weder einen amtlichen Lageplan noch eine Vermessung. Kläre bei
+          einem Bauantrag mit dem Bauamt, welcher Plan verlangt wird.</p>
+      </section>
+
+      <section id="ergebnis" hidden>
+        <h2 id="dateiname"></h2>
+        <p id="quelle" hidden></p>
+        <p id="erfunden" hidden>Diesen Ort gibt es nicht. Straßen, Nummern und Koordinaten sind erfunden.</p>
+        <details>
+          <summary id="angaben"></summary>
+          <ul id="zusammenfassung"></ul>
+        </details>
+      </section>
+
+      <form id="einstellungen" class="einstellungen" autocomplete="off" hidden>
+        <h2>Einstellungen</h2>
+        <label class="zeile" for="massstab">Maßstab
+          <select id="massstab" aria-describedby="massstab-hilfe">
+            <option value="100">1:100</option>
+            <option value="200">1:200</option>
+            <option value="250">1:250</option>
+            <option value="500" selected>1:500</option>
+            <option value="1000">1:1000</option>
+            <option value="2000">1:2000</option>
+          </select>
+        </label>
+        <p id="massstab-hilfe" class="leise">Passt Schrift und Zeichen an den Ausdruck an. Gezeichnet wird immer in echten Metern.</p>
+        <label class="wahl"><input id="fuellung" type="checkbox"> Flächen farbig füllen</label>
+        <label class="wahl"><input id="nullpunkt" type="checkbox" aria-describedby="nullpunkt-hilfe"> Nullpunkt verschieben</label>
+        <p id="nullpunkt-hilfe" class="leise">Hilft, wenn dein Zeichenprogramm mit den großen amtlichen Koordinaten ungenau zeichnet.</p>
+
+        <div class="zeile">
+          <h2>Ebenen</h2>
+          <span class="schalter">
+            <button id="alle-ebenen" type="button" aria-label="Alle Ebenen einblenden">Alle</button>
+            <button id="keine-ebene" type="button" aria-label="Alle Ebenen ausblenden">Keine</button>
+          </span>
+        </div>
+        <p class="leise">Was du ausblendest, fehlt auch in der DXF.</p>
+        <div id="ebenen"></div>
+      </form>
+
+      <details class="rechtliches">
+        <summary>Impressum und Datenschutz</summary>
+        <h2>Impressum</h2>
+        <p><!-- IMPRESSUM --></p>
+        <p>Diese Seite ist ein privates, nicht kommerzielles Projekt. Verantwortlich, auch für den Datenschutz, ist die hier genannte Person.</p>
+        <h2>Datenschutz</h2>
+        <p><strong>Deine eigenen Dateien</strong> verarbeitet nur dein Browser auf deinem Gerät. Sie werden nicht übertragen und
+          nicht gespeichert, außer du speicherst die DXF selbst. Die Seite verwendet keine Cookies und keine Statistik.
+          Solange umgewandelt wird, merkt sich der Tab nur, dass er arbeitet. So kann die Seite einen Abbruch erklären.</p>
+        <p><strong>Suchst du eine Adresse</strong>, fragt dein Browser direkt bei den Online-Diensten des Bundeslandes
+          an, das du ausgewählt hast. Andere Länder erfahren davon nichts, ich auch nicht. Das Land erhält dabei deine IP-Adresse und
+          die eingegebene Adresse, danach die Lage des gewählten Hauses. Es beginnt schon beim Tippen, ab dem dritten Buchstaben. In
+          manchen Ländern lädt eine Liste aller Orte bereits, sobald du das Adressfeld auswählst. Ohne diese Anfragen gibt es keine
+          Vorschläge und keinen Plan. Rechtsgrundlage ist das berechtigte Interesse, die gewünschte Suche zu ermöglichen (Art. 6 Abs. 1
+          Buchst. f DSGVO). Wie lange ein Land die Anfragen speichert, erfährst du dort. Willst du nichts
+          übertragen, öffne stattdessen eine eigene Datei. Angaben zu Eigentümern werden nicht abgefragt.</p>
+        <p><strong>Beim Aufruf der Seite</strong> erhält der Anbieter GitHub (GitHub Inc., USA) deine IP-Adresse und speichert sie
+          aus Sicherheitsgründen. Ohne die Adresse kann er die Seite nicht ausliefern. Rechtsgrundlage ist das berechtigte
+          Interesse, die Seite sicher bereitzustellen (Art. 6 Abs. 1 Buchst. f DSGVO). Daten können dabei in die USA gelangen.
+          Mehr dazu steht in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+        <p><strong>Deine Rechte:</strong> Du kannst Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung verlangen,
+          der Verarbeitung widersprechen und dich bei einer Datenschutzbehörde beschweren.</p>
+      </details>
+
+      <details class="rechtliches">
+        <summary>Nutzung, Quellcode und Datenquellen</summary>
+        <p><strong>Die Seite und die erzeugten Pläne</strong> darf jeder kostenlos nutzen, auch für bezahlte Projekte. Beachte dabei die
+          Lizenz der Daten und lass den Quellenvermerk unter dem Plan stehen.</p>
+        <p><strong>Der Quellcode ist offen.</strong> Du darfst ihn für nicht kommerzielle Zwecke nutzen, ändern und weitergeben. Den Code
+          oder eine Kopie der Seite zu verkaufen ist nicht erlaubt. Es gilt die Lizenz
+          <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial 1.0.0</a>. <!-- QUELLCODE --></p>
+        <p>Verwendete Bibliotheken nennen die <a href="./lizenzen.txt">Lizenzhinweise</a>.</p>
+        <h2>Datenquellen</h2>
+        <ul id="datenquellen"></ul>
+      </details>
+
+      <div id="abschluss" class="abschluss" hidden>
+        <p id="speicherhinweis" role="status"></p>
+        <button id="speichern" type="button">DXF speichern</button>
+        <p class="leise">Kein amtlicher Lageplan. Prüfe ihn, bevor du dich darauf verlässt.</p>
+      </div>
+    </div>
+
+    <section id="vorschau" class="vorschau" aria-label="Vorschau" hidden>
+      <div id="suche" class="suche" hidden>
+        <input type="search" role="combobox" aria-label="Adresse suchen" aria-expanded="false" aria-controls="adressen" aria-autocomplete="list"
+          placeholder="Adresse suchen, z. B. Hohe Str. 7" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <ul id="adressen" role="listbox" aria-label="Adressen" hidden></ul>
+        <p class="nichts" hidden>Diese Adresse ist im geladenen Plan nicht dabei. Andere Orte lädst du über „Andere Adresse“.</p>
+        <p class="nur-vorlesen" role="status"></p>
+      </div>
+      <div class="buehne">
+        <canvas id="plan" tabindex="0" role="application" aria-label="Lageplan" aria-describedby="tasten"></canvas>
+        <div class="werkzeuge">
+          <button id="ausschnitt-waehlen" type="button" aria-pressed="false">Ausschnitt wählen</button>
+          <button id="ausschnitt-entfernen" type="button" hidden>Ausschnitt entfernen</button>
+          <button id="naeher" type="button" aria-label="Vergrößern" title="Vergrößern">+</button>
+          <button id="weiter" type="button" aria-label="Verkleinern" title="Verkleinern">−</button>
+          <button id="alles" type="button">Alles zeigen</button>
+        </div>
+      </div>
+      <p id="tasten" class="leise">
+        <span class="fuer-finger">Zwei Finger: Zoom. Ein Finger: Verschieben. Tippen: Ein Flurstück wählen.</span>
+        <span class="fuer-maus">Mausrad: Zoom. Ziehen: Verschieben. Klick: Ein Flurstück wählen. Tastatur: Pfeiltasten, + und −, 0 zeigt alles.</span>
+      </p>
+      <p id="auswahlhilfe" class="leise" role="status"></p>
+    </section>
+  </main>
+  <script type="module" src="./start.ts"></script>
+</body>
+</html>

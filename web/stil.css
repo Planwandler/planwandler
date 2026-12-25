@@ -1,0 +1,288 @@
+:root {
+  --text: #1d2529;
+  --leise: #5a666c;
+  --linie: #c3ccd0;
+  --flaeche: #ffffff;
+  --grund: #f3f5f6;
+  --akzent: #0b5c7a;
+  --fehler: #a3231b;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--grund);
+  color: var(--text);
+  font: 1rem/1.5 "Segoe UI", system-ui, sans-serif;
+}
+
+/*
+ * Tapete aus zwei Lagen, die langsam gegeneinander ziehen. Ihre Figuren stehen in verschiedenen Zeilen und treffen sich nie.
+ * Jede Lage besteht aus zwei Hälften nebeneinander: Auf großen Bildschirmen wäre sie am Stück zu breit, dann stockt die Bewegung in Firefox.
+ * Die Linien sind weich gezeichnet: Dünne, scharfe Linien flimmern beim langsamen Ziehen, und das sieht wie Stocken aus.
+ */
+.tapete { position: fixed; z-index: -1; inset: 0; overflow: hidden; }
+/* Mit geladenem Plan soll nichts von ihm ablenken. */
+.mit-plan .tapete { display: none; }
+.tapete span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(50vw + 240px);
+  background: url("./tapete-vorn.svg");
+  transform-origin: 0 0;
+  animation: ziehen 80s linear -25s infinite;
+}
+.tapete .hinten { background-image: url("./tapete-hinten.svg"); animation: ziehen 120s linear -70s infinite reverse; }
+/* Setzt das Muster dort fort, wo die linke Hälfte endet, und dreht sich um denselben Punkt. */
+.tapete .rechts { left: calc(50vw + 240px); background-position-x: calc(-50vw - 240px); transform-origin: calc(-50vw - 240px) 0; }
+/* Genau eine Kachel weit, dann beginnt es unbemerkt von vorn. Ohne die unsichtbare Drehung rundet Firefox auf ganze Pixel, .01deg reicht dafür nicht. */
+@keyframes ziehen {
+  from { transform: translateX(0) rotate(.03deg); }
+  to { transform: translateX(-480px) rotate(.03deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tapete span { animation: none !important; }
+}
+/* Auf schmaleren Bildschirmen liegt Text darüber. */
+@media (max-width: 80rem) {
+  .tapete { opacity: .55; }
+}
+
+main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem; }
+h1 { margin: 0; font-size: 1.75rem; }
+h2 { margin: 0 0 .75rem; font-size: 1.125rem; overflow-wrap: anywhere; }
+header p { margin: .25rem 0 2rem; }
+.leise { margin: .75rem 0 0; color: var(--leise); font-size: .9375rem; }
+
+.adresssuche { padding: 1.25rem; border: 1px solid var(--linie); border-radius: 6px; background: var(--flaeche); }
+.adresssuche label { display: block; font-weight: 600; }
+.eingabezeile { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .375rem; }
+.adresssuche :is(input, select) { border: 1px solid var(--linie); border-radius: 4px; background: var(--flaeche); color: var(--text); font: inherit; }
+.adresssuche .suche { flex: 1 1 12rem; min-width: 0; max-width: none; margin: 0; }
+.adresssuche select { padding: .375rem .5rem; }
+.adresssuche :is(input, select):focus-visible { outline: 3px solid var(--akzent); outline-offset: -1px; }
+.adresssuche .zeile { flex-wrap: wrap; justify-content: start; gap: .5rem; margin-bottom: 0; font-weight: 400; }
+#mit-abruf { margin-top: .75rem; }
+#mit-abruf .zeile { margin-top: .75rem; }
+.oder { margin: 1.25rem 0 .75rem; color: var(--leise); }
+.nur-plan, .mit-plan .nur-start { display: none; }
+.mit-plan .nur-plan { display: inline; }
+
+.ablage {
+  position: relative;
+  display: grid;
+  gap: .25rem;
+  justify-items: center;
+  padding: 3rem 1rem;
+  border: 2px dashed var(--linie);
+  border-radius: 6px;
+  background: var(--flaeche);
+  text-align: center;
+  cursor: pointer;
+}
+.ablage:hover, .ablage.bereit { border-color: var(--akzent); }
+.ablage:focus-within { outline: 3px solid var(--akzent); outline-offset: 2px; }
+.ablage.gesperrt { opacity: .55; cursor: progress; }
+/* Bleibt für Tastatur und Vorleseprogramme erreichbar. */
+.ablage input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+
+.probieren { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-top: 1.5rem; }
+.probieren .leise { margin: 0; }
+.probieren button { border: 1px solid var(--akzent); background: var(--flaeche); color: var(--akzent); }
+.probieren button:hover { background: var(--grund); }
+
+section { margin-top: 2rem; }
+.erklaerung { margin-top: 2.5rem; }
+.erklaerung h2 { margin-bottom: .25rem; }
+.erklaerung p { margin: 0 0 1.5rem; }
+#meldung { margin: 0 0 .5rem; }
+progress { width: 100%; accent-color: var(--akzent); }
+
+.fehler {
+  margin: 2rem 0 0;
+  padding: .75rem 1rem;
+  border: 1px solid var(--fehler);
+  border-radius: 6px;
+  background: var(--flaeche);
+  color: var(--fehler);
+}
+
+#ergebnis, .liste { padding: 1.25rem; border: 1px solid var(--linie); border-radius: 6px; background: var(--flaeche); }
+#auswahl p { margin: 0 0 1rem; }
+.liste ul { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.liste button {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem 1rem;
+  width: 100%;
+  border: 1px solid var(--linie);
+  background: var(--flaeche);
+  color: var(--text);
+  font-weight: 400;
+  text-align: left;
+}
+.liste button:hover { border-color: var(--akzent); }
+.liste button span { overflow-wrap: anywhere; min-width: 0; }
+.liste button small { color: var(--leise); font-size: .9375rem; }
+
+#ergebnis h2 { margin-bottom: .25rem; }
+#ergebnis p { margin: 0 0 .5rem; }
+#ergebnis summary { cursor: pointer; }
+#ergebnis ul { margin: .5rem 0 0; padding-left: 1.25rem; }
+
+.einstellungen { margin-top: 1.25rem; padding: 1.25rem; border: 1px solid var(--linie); border-radius: 6px; background: var(--flaeche); }
+.einstellungen .leise { margin: 0 0 .75rem; font-size: .875rem; }
+.zeile { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .25rem; }
+.zeile h2 { margin: 0; }
+.einstellungen div.zeile { margin-top: 1.5rem; }
+.einstellungen select { padding: .375rem .5rem; border: 1px solid var(--linie); border-radius: 4px; background: var(--flaeche); color: var(--text); font: inherit; }
+.wahl { display: flex; align-items: baseline; gap: .5rem; padding: .125rem 0; cursor: pointer; }
+.wahl input { flex: none; margin: 0; accent-color: var(--akzent); }
+.einstellungen :is(select, input):focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
+.einstellungen fieldset { margin: .75rem 0 0; padding: 0; border: 0; }
+.einstellungen legend { padding: 0; font-weight: 600; }
+.farbe { flex: none; width: .75rem; height: .75rem; border: 1px solid var(--linie); border-radius: 2px; }
+.schalter { display: flex; gap: .375rem; }
+.schalter button { padding: .125rem .625rem; border: 1px solid var(--linie); background: var(--flaeche); color: var(--text); font-weight: 400; }
+.schalter button:hover { border-color: var(--akzent); }
+
+.rechtliches { margin-top: 1.25rem; color: var(--leise); font-size: .875rem; }
+.rechtliches summary { cursor: pointer; }
+.rechtliches h2 { margin: 1rem 0 0; font-size: 1rem; }
+.rechtliches p { margin: .5rem 0 0; }
+.rechtliches ul { margin: .5rem 0 0; padding-left: 1.25rem; }
+.rechtliches a { color: var(--akzent); overflow-wrap: anywhere; }
+
+/* Bleibt beim Blättern durch die Einstellungen sichtbar. */
+.abschluss { position: sticky; bottom: 0; padding: 1rem 0; background: var(--grund); }
+.abschluss p { margin: 0 0 .5rem; }
+.abschluss p:empty { display: none; }
+.abschluss button { width: 100%; }
+.abschluss button + .leise { margin: .5rem 0 0; font-size: .875rem; }
+
+button {
+  padding: .625rem 1.25rem;
+  border: 0;
+  border-radius: 4px;
+  background: var(--akzent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  /* Zweimal schnell tippen vergrößert sonst die Seite. */
+  touch-action: manipulation;
+}
+button:hover { background: #084860; }
+/* Verzögert, damit der Knopf beim kurzen Neuzeichnen nicht flackert. */
+button:disabled { opacity: .5; cursor: default; transition: opacity 0s .6s; }
+button:focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
+
+.vorschau { position: relative; display: flex; flex-direction: column; margin: 0; }
+.vorschau canvas {
+  flex: none;
+  width: 100%;
+  height: 55vh;
+  height: 55svh;
+  min-height: 12rem;
+  border: 1px solid var(--linie);
+  border-radius: 6px;
+  background: var(--flaeche);
+  cursor: grab;
+  /* Finger bedienen hier den Plan und blättern nicht die Seite. */
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.suche { position: relative; max-width: 26rem; margin-bottom: .5rem; }
+.suche input { width: 100%; padding: .5rem .75rem; border: 1px solid var(--linie); border-radius: 4px; background: var(--flaeche); color: var(--text); font: inherit; }
+.suche input:focus-visible { outline: 3px solid var(--akzent); outline-offset: -1px; }
+.suche :is(ul, .nichts) {
+  position: absolute;
+  z-index: 1;
+  top: 100%;
+  width: 100%;
+  margin: .25rem 0 0;
+  padding: .25rem 0;
+  border: 1px solid var(--linie);
+  border-radius: 4px;
+  background: var(--flaeche);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 15%);
+  list-style: none;
+}
+.suche ul { max-height: min(20rem, 50vh); overflow-y: auto; }
+.suche .nichts { padding: .5rem .75rem; color: var(--leise); }
+.suche li { padding: .375rem .75rem; cursor: pointer; overflow-wrap: anywhere; }
+.suche li small { color: var(--leise); }
+.suche li[aria-selected=true] small { color: inherit; }
+.suche li:hover { background: var(--grund); }
+.suche li[aria-selected=true] { background: var(--akzent); color: #fff; }
+.nur-vorlesen { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+.vorschau canvas.zieht { cursor: grabbing; }
+.vorschau canvas.waehlt { cursor: crosshair; }
+.vorschau canvas:focus-visible { outline: 3px solid var(--akzent); outline-offset: -1px; }
+.vorschau .leise { margin: .5rem 0 0; }
+.vorschau .leise:empty { display: none; }
+.werkzeuge { display: flex; flex-wrap: wrap; gap: .375rem; margin-top: .5rem; }
+.werkzeuge button {
+  min-width: 2.5rem;
+  padding: .375rem .75rem;
+  border: 1px solid var(--linie);
+  background: var(--flaeche);
+  color: var(--text);
+}
+.werkzeuge button:hover { border-color: var(--akzent); }
+.werkzeuge button[aria-pressed=true] { border-color: var(--akzent); background: var(--akzent); color: #fff; }
+
+/* Mit Plan steht die Vorschau zuerst, darunter die Bedienung. Unter ihr bleibt Platz zum Blättern mit dem Finger. */
+.mit-plan main { display: flex; flex-direction: column; gap: 1.25rem; max-width: none; padding: 1.25rem; }
+.mit-plan header { margin-bottom: .75rem; }
+.mit-plan :is(header p, .ablage .endungen) { display: none; }
+.mit-plan .ablage { margin-top: 1rem; padding: .625rem 1rem; }
+.mit-plan .adresssuche { padding: 1rem; }
+.mit-plan .adresssuche .leise { margin-top: .5rem; font-size: .875rem; }
+.mit-plan .ablage + .leise { margin-top: .375rem; font-size: .875rem; }
+.mit-plan :is(#ergebnis, .einstellungen) { padding: 1rem; }
+.mit-plan .bedienung > :is(section, form) { margin-top: 1rem; }
+.mit-plan .vorschau { order: -1; }
+
+/* Breiter Bildschirm oder quer gehaltenes Handy: Bedienung links, Vorschau daneben über die ganze Fensterhöhe. */
+@media (min-width: 56rem), (min-width: 48rem) and (orientation: landscape) {
+  .mit-plan main { display: grid; grid-template-columns: 20rem minmax(0, 1fr); height: 100vh; height: 100dvh; }
+  .mit-plan .bedienung { overflow-y: auto; }
+  .mit-plan .vorschau { order: 0; min-height: 0; }
+  .buehne { position: relative; flex: 1; display: flex; flex-direction: column; min-height: 0; }
+  .mit-plan .vorschau canvas { flex: 1; min-height: 0; }
+  .werkzeuge { position: absolute; top: .75rem; right: .75rem; justify-content: flex-end; margin: 0; }
+}
+
+@media (max-width: 40rem) {
+  main { padding: 1.5rem 1rem; }
+  header p { margin-bottom: 1.25rem; }
+  .ablage { padding: 2rem 1rem; }
+  .mit-plan main { padding: .75rem; }
+}
+
+/* Texte passend zur Bedienung. Ein Laptop mit Touchscreen zeigt die Hinweise für beides. */
+.nur-finger, .fuer-finger { display: none; }
+@media (any-pointer: coarse) {
+  .fuer-finger { display: inline; }
+}
+@media (hover: none) and (pointer: coarse) {
+  .fuer-maus { display: none; }
+  .nur-finger { display: inline; }
+}
+/* Finger brauchen größere Ziele als die Maus. */
+@media (pointer: coarse) {
+  button, .einstellungen select, .adresssuche :is(input, select) { min-height: 2.75rem; }
+  .schalter button, .werkzeuge button { min-width: 2.75rem; }
+  .suche :is(input, li) { min-height: 2.75rem; }
+  .suche li { display: flex; align-items: center; gap: .5rem; }
+  .wahl { align-items: center; padding: .625rem 0; }
+  .wahl input { width: 1.25rem; height: 1.25rem; }
+  summary { padding: .5rem 0; }
+}
