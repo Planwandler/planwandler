@@ -300,7 +300,6 @@ function richteLandwahlEin(): void {
   const laender = Object.entries(LAENDER).sort(([, a], [, b]) => a.name.localeCompare(b.name, 'de'));
   landwahl.replaceChildren(...laender.map(([kuerzel, { name }]) => new Option(name, kuerzel)), ...OHNE_ABRUF.map(({ name }) => new Option(name)));
   landwahl.value = 'NW' satisfies Landeskuerzel;
-  element('laenderliste').textContent = new Intl.ListFormat('de').format(laender.map(([, { name }]) => name));
   element('datenquellen').replaceChildren(...laender.map(([, land]) => nenneDatenquelle(land)));
   landwahl.addEventListener('change', () => {
     adresswahl.leere();

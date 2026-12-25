@@ -311,7 +311,7 @@ export type Landeskuerzel = keyof typeof LAENDER;
 
 /** Stehen auch zur Wahl, damit man dort den Weg über die eigene Datei findet. */
 export const OHNE_ABRUF = [
-  { name: 'Bayern', grund: 'Bayern gibt Flurstücke nicht kostenlos heraus. Besorge dir eine NAS-Datei beim Amt und öffne sie hier unten.' },
+  { name: 'Bayern', grund: 'Bayern stellt Flurstücke nicht kostenlos bereit. Du kannst aber eine NAS-Datei vom zuständigen Amt unten öffnen.' },
 ];
 
 /** Lizenztexte zu den Kürzeln, die in der Quelle stehen. */
