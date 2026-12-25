@@ -1,5 +1,5 @@
 /**
- * Setzt Impressum und Link zum Quellcode beim Bauen ein. So steht im Code niemand,
+ * Setzt Impressum, Link zum Quellcode und Adresse der Seite beim Bauen ein. So steht im Code niemand,
  * und wer die Seite selbst betreibt, zeigt nicht versehentlich fremde Angaben.
  */
 export const VORSATZ = ['BETREIBER_', 'GITHUB_REPOSITORY'];
@@ -20,5 +20,15 @@ const impressum = ({ BETREIBER_NAME: name, BETREIBER_ANSCHRIFT: anschrift, BETRE
 const quellcode = ({ GITHUB_REPOSITORY: repo }: Umgebung): string =>
   (repo ? `<a href="https://github.com/${maskiere(repo)}">Quellcode auf GitHub ansehen</a>` : '');
 
+/** Adresse auf GitHub Pages. Suchmaschinen erkennen daran, welche Fassung sie zeigen sollen. */
+const adresse = ({ GITHUB_REPOSITORY: repo }: Umgebung): string => {
+  const [konto, name] = (repo ?? '').split('/');
+  if (!konto || !name) return '';
+  const server = `${konto.toLowerCase()}.github.io`;
+  const url = maskiere(`https://${server}/${name.toLowerCase() === server ? '' : `${name}/`}`);
+  return `<link rel="canonical" href="${url}">\n  <meta property="og:url" content="${url}">`;
+};
+
 export const setzeEin = (html: string, umgebung: Umgebung): string =>
-  html.replace('<!-- IMPRESSUM -->', () => impressum(umgebung)).replace('<!-- QUELLCODE -->', () => quellcode(umgebung));
+  html.replace('<!-- IMPRESSUM -->', () => impressum(umgebung)).replace('<!-- QUELLCODE -->', () => quellcode(umgebung))
+    .replace('<!-- ADRESSE -->', () => adresse(umgebung));

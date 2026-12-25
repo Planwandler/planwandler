@@ -4,8 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Kostenloser Lageplan als DXF: Bundesland und Adresse wählen oder eine eigene NAS-Datei öffnen.">
-  <title>Planwandler: Lageplan als DXF</title>
+  <title>Lageplan als DXF kostenlos erstellen | Planwandler</title>
+  <meta name="description" content="Lageplan mit Flurstücken, Gebäuden und Hausnummern kostenlos als DXF für CAD: Adresse eingeben, Plan ansehen, speichern. Ohne Anmeldung, mit offenen Katasterdaten (ALKIS) oder eigener NAS-Datei.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Planwandler">
+  <meta property="og:title" content="Lageplan als DXF kostenlos erstellen">
+  <meta property="og:description" content="Adresse eingeben, Plan ansehen, als DXF speichern. Ohne Anmeldung, für alle Bundesländer außer Bayern.">
+  <!-- ADRESSE -->
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./stil.css">
 </head>
@@ -15,7 +21,7 @@
     <div class="bedienung">
       <header>
         <h1>Planwandler</h1>
-        <p>Macht aus Katasterdaten einen beschrifteten Lageplan als DXF.</p>
+        <p>Macht aus Katasterdaten kostenlos einen beschrifteten Lageplan als DXF.</p>
       </header>
 
       <form id="adresssuche" class="adresssuche" autocomplete="off">
@@ -78,6 +84,10 @@
       </section>
 
       <section id="erklaerung" class="erklaerung">
+        <h2>Wie bekomme ich einen Lageplan als DXF?</h2>
+        <p>Wähle das Bundesland, gib die Adresse ein und speichere den Plan. Er zeigt Flurstücke mit Nummern, Gebäude, Hausnummern und
+          Straßennamen aus dem Liegenschaftskataster (ALKIS). Die Datei öffnest du in einem CAD-Programm, zum Beispiel LibreCAD. Das kostet nichts, auch nicht
+          für bezahlte Projekte.</p>
         <h2>Woher bekomme ich eine NAS-Datei?</h2>
         <p>Für diese Länder brauchst du keine, dort reicht die Adresse: <span id="laenderliste"></span>. Sonst bekommst du sie vom Katasteramt oder von der Vermessungsverwaltung deines Bundeslandes. Manche Länder bieten die Daten auch zum
           Herunterladen an. Frag nach einem „Bestandsdatenauszug im Format NAS, GeoInfoDok 7“. Angaben zu Eigentümern

@@ -13,6 +13,13 @@ describe('Angaben zum Betreiber', () => {
     );
   });
 
+  it('nennen Suchmaschinen die richtige Adresse, auch bei einer eigenen Instanz', () => {
+    const kopf = (repo?: string) => setzeEin('<!-- ADRESSE -->', { GITHUB_REPOSITORY: repo });
+    expect(kopf('Muster/plan')).toBe('<link rel="canonical" href="https://muster.github.io/plan/">\n  <meta property="og:url" content="https://muster.github.io/plan/">');
+    expect(kopf('Muster/muster.github.io')).toContain('href="https://muster.github.io/"');
+    expect(kopf()).toBe('');
+  });
+
   it('nehmen auch echte Zeilenumbrüche an und machen Sonderzeichen unschädlich', () => {
     const html = setzeEin(SEITE, { ...ANGABEN, BETREIBER_NAME: 'A & <b>$&', BETREIBER_ANSCHRIFT: 'Weg 1\r\nOrt' });
     expect(html).toContain('A &#38; &#60;b&#62;$&#38;<br>Weg 1<br>Ort<br>');
@@ -24,7 +31,7 @@ describe('Angaben zum Betreiber', () => {
 
   it('haben ihren Platz auf der Seite, dort steht sonst niemand', () => {
     const seite = readFileSync('web/index.html', 'utf8');
-    for (const platz of ['<!-- IMPRESSUM -->', '<!-- QUELLCODE -->']) expect(seite.split(platz)).toHaveLength(2);
+    for (const platz of ['<!-- IMPRESSUM -->', '<!-- QUELLCODE -->', '<!-- ADRESSE -->']) expect(seite.split(platz)).toHaveLength(2);
     expect(seite).not.toMatch(/mailto:|noindex/);
   });
 });
