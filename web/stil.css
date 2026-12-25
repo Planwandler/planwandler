@@ -198,6 +198,25 @@ button:focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
   -webkit-touch-callout: none;
   -webkit-tap-highlight-color: transparent;
 }
+.blatt { position: relative; display: flex; flex-direction: column; min-height: 0; }
+/* Klein in der Ecke wie bei Online-Karten. Klicks gehen an den Plan darunter. */
+#quelle {
+  position: absolute;
+  right: 1px;
+  bottom: 1px;
+  max-width: calc(100% - 2px);
+  margin: 0;
+  padding: .125rem .375rem;
+  border-radius: 6px 0 5px;
+  background: rgb(255 255 255 / 85%);
+  color: var(--leise);
+  font-size: .6875rem;
+  line-height: 1.35;
+  text-align: right;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
 .suche { position: relative; max-width: 26rem; margin-bottom: .5rem; }
 .suche input { width: 100%; padding: .5rem .75rem; border: 1px solid var(--linie); border-radius: 4px; background: var(--flaeche); color: var(--text); font: inherit; }
 .suche input:focus-visible { outline: 3px solid var(--akzent); outline-offset: -1px; }
@@ -256,7 +275,7 @@ button:focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
   .mit-plan .bedienung { overflow-y: auto; }
   .mit-plan .vorschau { order: 0; min-height: 0; }
   .buehne { position: relative; flex: 1; display: flex; flex-direction: column; min-height: 0; }
-  .mit-plan .vorschau canvas { flex: 1; min-height: 0; }
+  .mit-plan .vorschau :is(.blatt, canvas) { flex: 1; min-height: 0; }
   .werkzeuge { position: absolute; top: .75rem; right: .75rem; justify-content: flex-end; margin: 0; }
 }
 

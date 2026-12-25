@@ -4,15 +4,15 @@ import { istNotiz, type Notizebene, type Plan, type PlanText } from './modell.ts
 
 /** Volle hundert Meter lassen sich leicht merken und von Hand zurückrechnen. */
 const SCHRITT = 100;
-const PAPIER_MM = 2.5;
+/** Schrifthöhe auf dem Papier. Die Quelle muss lesbar sein, soll aber nicht auffallen. */
+const PAPIER_MM: Record<Notizebene, number> = { NULLPUNKT: 2.5, QUELLE: 1.2 };
 
-/** Text unter dem Bereich mit etwas Abstand, je Zeile eine Notiz. */
-const schreibe = (ebene: Notizebene, inhalt: string, bereich: Bereich, massstab: number): PlanText => {
-  const hoehe = (PAPIER_MM * massstab) / 1000;
-  return { ebene, inhalt, ...unter(bereich, hoehe, 0), hoehe, drehung: 0, horizontal: 'links', vertikal: 'basis' };
+/** Text unter dem Bereich mit etwas Abstand. Die Quelle steht rechts in der Ecke. */
+const schreibe = (ebene: Notizebene, inhalt: string, { minX, minY, maxX }: Bereich, massstab: number): PlanText => {
+  const hoehe = (PAPIER_MM[ebene] * massstab) / 1000;
+  const horizontal = ebene === 'QUELLE' ? 'rechts' : 'links';
+  return { ebene, inhalt, x: horizontal === 'rechts' ? maxX : minX, y: minY - 3 * hoehe, hoehe, drehung: 0, horizontal, vertikal: 'basis' };
 };
-
-const unter = ({ minX, minY }: Bereich, hoehe: number, zeile: number): Punkt => ({ x: minX, y: minY - (3 + 2 * zeile) * hoehe });
 
 /** Schreibt unter den Plan, woher die Daten sind. Die Länder verlangen das bei jeder Weitergabe. */
 export const nenneQuelle = (plan: Plan, massstab: number, quelle: string): Plan =>
@@ -43,7 +43,14 @@ export function setzeNullpunkt(
 }
 
 /** Ordnet die Notizen untereinander unter dem Bereich an. Am Rand des ganzen Plans fände sie bei einem Ausschnitt niemand. */
-export function rueckeNotizen(plan: Plan, bereich: Bereich): Plan {
-  let zeile = 0;
-  return { ...plan, texte: plan.texte.map((text) => (istNotiz(text) ? { ...text, ...unter(bereich, text.hoehe, zeile++) } : text)) };
+export function rueckeNotizen(plan: Plan, { minX, minY, maxX }: Bereich): Plan {
+  let unten = minY;
+  return {
+    ...plan,
+    texte: plan.texte.map((text) => {
+      if (!istNotiz(text)) return text;
+      unten -= (unten === minY ? 3 : 2) * text.hoehe;
+      return { ...text, x: text.horizontal === 'rechts' ? maxX : minX, y: unten };
+    }),
+  };
 }

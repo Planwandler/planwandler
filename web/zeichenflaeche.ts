@@ -241,7 +241,8 @@ export function richteEin(canvas: HTMLCanvasElement, { aufgezogen, angeklickt }:
   return {
     zeige({ plan, umgebung: rundherum, flurstuecke: anklickbar, ausdehnung, versatz }) {
       if (!vorlage) eingepasst = true;
-      vorlage = bereiteVor(plan);
+      // Die Quelle steht fest in der Ecke, im Plan läge sie beim Zoomen mitten im Bild.
+      vorlage = bereiteVor({ ...plan, texte: plan.texte.filter(({ ebene }) => ebene !== 'QUELLE') });
       umgebung = rundherum && bereiteVor(rundherum);
       flurstuecke = anklickbar;
       // Nur nach den Linien: In Schleswig-Holstein stehen Bahnnamen weit außerhalb.

@@ -105,7 +105,6 @@
 
       <section id="ergebnis" hidden>
         <h2 id="dateiname"></h2>
-        <p id="quelle" hidden></p>
         <p id="erfunden" hidden>Diesen Ort gibt es nicht. Straßen, Nummern und Koordinaten sind erfunden.</p>
         <details>
           <summary id="angaben"></summary>
@@ -193,7 +192,10 @@
         <p class="nur-vorlesen" role="status"></p>
       </div>
       <div class="buehne">
-        <canvas id="plan" tabindex="0" role="application" aria-label="Lageplan" aria-describedby="tasten"></canvas>
+        <div class="blatt">
+          <canvas id="plan" tabindex="0" role="application" aria-label="Lageplan" aria-describedby="tasten"></canvas>
+          <p id="quelle" hidden></p>
+        </div>
         <div class="werkzeuge">
           <button id="ausschnitt-waehlen" type="button" aria-pressed="false">Ausschnitt wählen</button>
           <button id="ausschnitt-entfernen" type="button" hidden>Ausschnitt entfernen</button>

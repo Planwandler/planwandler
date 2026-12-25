@@ -23,6 +23,17 @@ describe('Quellenvermerk', () => {
     expect(plan.texte.find(({ ebene }) => ebene === 'QUELLE')!.y).toBeLessThan(ausdehnung.minY);
   });
 
+  it('steht klein und rechtsbündig in der Ecke, auch unter einem Ausschnitt', () => {
+    const ausschnitt = { minX: 1, minY: 4, maxX: 2, maxY: 5 };
+    for (const [auswahl, rechts, unten] of [[{}, 10, 0], [{ ausschnitt }, ausschnitt.maxX, ausschnitt.minY]] as const) {
+      const notiz = wandle({ ...EINSTELLUNGEN, ...auswahl }).plan.texte.find(({ ebene }) => ebene === 'QUELLE')!;
+      expect(notiz).toMatchObject({ x: rechts, horizontal: 'rechts' });
+      expect(notiz.y + notiz.hoehe).toBeLessThan(unten);
+      // Kleiner als eine Hausnummer.
+      expect(notiz.hoehe).toBeLessThan(0.875);
+    }
+  });
+
   it('bleibt bei ausgeblendeten Ebenen und jedem Ausschnitt', () => {
     const { ebenen } = wandle(EINSTELLUNGEN);
     const ausgeblendet = ebenen.filter((ebene) => ebene !== 'QUELLE' && ebene !== 'NULLPUNKT');
@@ -36,7 +47,7 @@ describe('Quellenvermerk', () => {
     for (const ausschnitt of [undefined, { minX: 1, minY: 4, maxX: 2, maxY: 5 }]) {
       const { plan } = wandle({ ...EINSTELLUNGEN, nullpunkt: true, ausschnitt });
       const [a, b] = ['QUELLE', 'NULLPUNKT'].map((ebene) => plan.texte.find((text) => text.ebene === ebene)!);
-      expect(Math.abs(a!.y - b!.y)).toBeGreaterThan(1.5 * a!.hoehe);
+      expect(a!.y - b!.y - b!.hoehe).toBeGreaterThan(0.2);
     }
   });
 
@@ -45,7 +56,7 @@ describe('Quellenvermerk', () => {
       const { plan, dxf } = umwandler(nas, `${QUELLE}\nLizenz: www.example.org`)({ ...EINSTELLUNGEN, nullpunkt });
       expect(texteIn(dxf, 'QUELLE')).toEqual([QUELLE, 'Lizenz: www.example.org']);
       const hoehen = plan.texte.filter(({ ebene }) => ebene === 'QUELLE' || ebene === 'NULLPUNKT').map(({ y }) => y).sort((a, b) => a - b);
-      for (const [i, y] of hoehen.slice(1).entries()) expect(y - hoehen[i]!).toBeGreaterThan(1.5);
+      for (const [i, y] of hoehen.slice(1).entries()) expect(y - hoehen[i]!).toBeGreaterThan(0.8);
     }
   });
 
