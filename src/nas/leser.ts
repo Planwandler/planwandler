@@ -104,6 +104,8 @@ export interface NasObjekt extends Geometrien {
   felder: Record<string, string>;
   /** Kennungen der Objekte, auf die verwiesen wird. */
   verweise: Record<string, string[]>;
+  /** Karten, für die eine Beschriftung gedacht ist, zum Beispiel `DKKM500`. */
+  modelle?: string[];
 }
 
 export interface NasErgebnis {
@@ -194,6 +196,7 @@ export class NasLeser {
         // Landschaftsmodelle heißen Basis-DLM, DLM50 und so weiter, das Kataster DLKM.
         if (this.#modelle.length > 0 && this.#modelle.every((modell) => LANDSCHAFTSMODELL.test(modell))) this.#ausLandschaftsmodell++;
         else this.#objekte.push(this.#objekt);
+        if (this.#modelle.length > 0 && this.#objekt.typ.startsWith('AP_')) this.#objekt.modelle = this.#modelle;
         this.#objekt = undefined;
         return;
       }
@@ -275,7 +278,10 @@ export class NasLeser {
     // Nur `position` ist die Lage im Plan, andere Geometrien wie Objektkoordinaten sind Zusatzangaben.
     if (this.#pfad[0] === 'position') {
       if (name !== 'position') this.#geometrie.oeffne(name);
-    } else if (this.#istModell() || this.#istFeld()) {
+    } else if (this.#istModell()) {
+      // Eigene Modelle der Länder stehen nur am Ende eines Verweises.
+      this.#text = ziel.slice(ziel.lastIndexOf('/') + 1);
+    } else if (this.#istFeld()) {
       this.#text = '';
     } else if (this.#pfad.length === 1 && ziel.startsWith(OID)
       && (this.#objekt!.typ === 'AX_LagebezeichnungMitHausnummer' ? VERWEISE_DER_HAUSNUMMER : VERWEISE).includes(name)) {

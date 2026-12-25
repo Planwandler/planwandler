@@ -6,6 +6,7 @@ import { fuelleFlaechen } from './fuellungen.ts';
 import { beschrifteGeschosse } from './geschosse.ts';
 import { melde, nachKennung, umringe } from './helfer.ts';
 import type { Plan, PlanText } from './modell.ts';
+import { waehleTexte } from './kartenmodell.ts';
 import { zeichnePfeile } from './pfeile.ts';
 import { zeichneSymbole } from './symbole.ts';
 import { zeichneWaelle } from './waelle.ts';
@@ -24,7 +25,8 @@ const PAPIER_MM = { radiusMitMarke: 0.5, radiusOhneMarke: 0.25 };
 const OHNE_MARKE = ['1700', '1710', '9500', '9600'];
 
 /** Verknüpft die gelesenen Objekte zum fertigen Lageplan. */
-export function erstellePlan(objekte: NasObjekt[], { massstab, fuellung = false }: PlanOptionen): Plan {
+export function erstellePlan(alle: NasObjekt[], { massstab, fuellung = false }: PlanOptionen): Plan {
+  const objekte = waehleTexte(alle, massstab);
   const plan: Plan = { fuellungen: [], linien: [], kreise: [], texte: [], hinweise: [] };
   const meter = (mm: number): number => (mm * massstab) / 1000;
 
