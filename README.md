@@ -16,6 +16,18 @@ Erzeugt aus deutschen Katasterdaten (ALKIS) beschriftete Lagepläne als DXF. Lä
 - Kommandozeile für eigene NAS-Dateien
 - Eigentümer- und Buchungsdaten werden weder abgefragt noch übernommen
 
+## So funktioniert es
+
+Die Bundesländer stellen ihre Katasterdaten über offene Schnittstellen (WFS) bereit, allerdings als Rohdaten und je nach Land in einem anderen Format.
+Planwandler macht daraus einen einheitlichen Plan:
+
+1. **Suchen:** Der Browser fragt beim gewählten Land nach der Adresse und bekommt die Lage des Hauses.
+2. **Laden:** Er holt die Katasterdaten der Umgebung direkt vom Land. Bei einer eigenen Datei entfallen die ersten beiden Schritte.
+3. **Verknüpfen:** Flurstücke, Gebäude, Nummern und Namen werden einander zugeordnet und beschriftet.
+4. **Zeichnen:** Aus dem fertigen Plan entstehen die Vorschau und die DXF-Datei.
+
+Alles davon läuft im Browser. Einen eigenen Server gibt es nicht, GitHub Pages liefert nur die Seite selbst aus.
+
 ## Schnellstart
 
 Voraussetzung ist [Node.js](https://nodejs.org) ab Version 26.
